@@ -20,6 +20,11 @@
 </p>
 
 <p align="center">
+  <a href="https://jeevan-rakshak.vercel.app"><strong>🌐 Live Demo</strong></a> · 
+  <a href="https://github.com/siddhesh940/JeevanRakshak"><strong>📦 GitHub Repo</strong></a>
+</p>
+
+<p align="center">
   <a href="#-features">Features</a> •
   <a href="#-tech-stack">Tech Stack</a> •
   <a href="#-getting-started">Getting Started</a> •
@@ -129,8 +134,8 @@ Whether you're a bystander witnessing a cardiac arrest, a first responder in a r
 ### 1. Clone the Repository
 
 ```bash
-git clone https://github.com/your-username/jeevanrakshak-pro.git
-cd jeevanrakshak-pro
+git clone https://github.com/siddhesh940/JeevanRakshak.git
+cd JeevanRakshak
 ```
 
 ### 2. Install Dependencies
